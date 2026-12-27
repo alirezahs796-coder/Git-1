@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هفته نگار | Weekly Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="brand">
+                <div class="logo">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div>
+                    <h1>هفته نگار</h1>
+                    <p>پیگیری عادت‌های هفتگی</p>
+                </div>
+            </div>
+            <div class="week-chip">
+                این هفته
+            </div>
+        </header>
+        <section class="stats">
+            <div class="card main-card">
+                <h3>پیشرفت هفته</h3>
+                <h2 id="overallPercent">0%</h2>
+                <p id="overallText">0 از 0 روز انجام شده</p>
+                <div class="progress">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+            <div class="card">
+                <h4>بهترین روند</h4>
+                <h2 id="bestStreak">0</h2>
+                <p>روز متوالی</p>
+            </div>
+            <div class="card">
+                <h4>امروز</h4>
+                <h2 id="todayCount">0</h2>
+                <p>عادت انجام شده</p>
+            </div>
+        </section>
+        <section class="add-section">
+            <input
+                type="text"
+                id="habitInput"
+                placeholder="20 شنا در روز ">
+            <button id="addBtn">
+                افزودن 
+            </button>
+        </section>
+        <p id="error" class="error"></p>
+        <section>
+            <div id="habitList" class="habit-list">
+            </div>
+            <div id="emptyState" class="empty-state">
+                هنوز عادتی اضافه نشده است.
+            </div>
+        </section>
+        <div class="reset-box">
+            <button id="resetBtn">
+                ریست هفته
+            </button>
+        </div>
+    </div>
+    <template id="habitTemplate">
+        <div class="habit-card">
+            <div class="habit-header">
+                <div>
+                    <h3 class="habit-title"></h3>
+                    <small class="habit-meta"></small>
+                </div>
+                <div class="habit-right">
+                    <span class="habit-percent"></span>
+                    <button class="delete-btn">
+                        حذف
+                    </button>
+                </div>
+            </div>
+            <div class="days">
+                <div class="day">
+                    <span>SAT</span>
+                    <button class="day-btn" data-day="0"></button>
+                </div>
+                <div class="day">
+                    <span>SUN</span>
+                    <button class="day-btn" data-day="1"></button>
+                </div>
+                <div class="day">
+                    <span>MON</span>
+                    <button class="day-btn" data-day="2"></button>
+                </div>
+                <div class="day">
+                    <span>TUE</span>
+                    <button class="day-btn" data-day="3"></button>
+                </div>
+                <div class="day">
+                    <span>WED</span>
+                    <button class="day-btn" data-day="4"></button>
+                </div>
+                <div class="day">
+                    <span>THU</span>
+                    <button class="day-btn" data-day="5"></button>
+                </div>
+                <div class="day">
+                    <span>FRI</span>
+                    <button class="day-btn" data-day="6"></button>
+                </div>
+            </div>
+        </div>
+    </template>
+    <script src="script.js"></script>
+</body>
+</html>
